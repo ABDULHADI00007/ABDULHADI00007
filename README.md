@@ -1,84 +1,71 @@
-# Hi 👋, I'm Hadi Siddique
+# Hi 👋, I'm Hadi Siddiqui
 
-### Full Stack Developer | MERN Stack (MongoDB, Express, React, Node.js)
+### Full Stack Developer | MERN Stack | React.js, Next.js, Node.js, TypeScript | Karachi
 
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=00F7FF&center=true&vCenter=true&width=500&lines=Full+Stack+Developer;MERN+Stack+Enthusiast;Building+Cool+Web+Apps)
----
-
-## 💫 About Me:
-🔭 I'm currently working on a **full stack Social Media App using MERN**
-🤝 I'm looking to collaborate on **open-source MERN stack projects**
-🆘 I'm looking for help with **Docker & DevOps deployment**
-🌱 I'm currently learning **Next.js, TypeScript, AWS, PHP, MySQL**
-💬 Ask me about **React, Node.js, MongoDB, REST APIs**
-⚡ Fun fact: **I debug better with coffee ☕**
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=00F7FF&center=true&vCenter=true&width=435&lines=Full+Stack+Developer;MERN+Stack+Developer;React+%7C+Next.js+%7C+Node.js+%7C+TypeScript;Building+modern+web+experiences)
 
 ---
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/your-linkedin-username)
-[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:abdulhadikhan2k5@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-100000?logo=github&logoColor=white)](https://github.com/ABDULHADI00007)
+## 💫 About Me
+
+- 💻 Full Stack Developer based in **Karachi** with **2.5 years of experience**
+- 🎓 BS Computer Science (in progress) — **University of Karachi**
+- 🧑‍💻 Also training at **Aptech**
+- 🤝 Interested in collaborating on open-source and real-world MERN stack projects
+- 💬 Ask me about **React, Next.js, Node.js, MongoDB, REST APIs**
+- ⚡ Fun fact: **I debug better with coffee ☕**
 
 ---
 
-## 💻 Tech Stack:
+## 🛠️ Tech Stack & Skills
 
-**Frontend**
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-%23F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
-![jQuery](https://img.shields.io/badge/jquery-%230769AD.svg?style=for-the-badge&logo=jquery&logoColor=white)
-![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white)
-![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![React.js](https://img.shields.io/badge/React.js-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white)
+![GSAP](https://img.shields.io/badge/GSAP-88CE02?style=for-the-badge&logo=greensock&logoColor=white)
+![Redux](https://img.shields.io/badge/Redux-593D88?style=for-the-badge&logo=redux&logoColor=white)
+![Socket.io](https://img.shields.io/badge/Socket.io-010101?style=for-the-badge&logo=socketdotio&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
+![REST APIs](https://img.shields.io/badge/REST_APIs-005571?style=for-the-badge&logo=rest&logoColor=white)
 
-**Backend**
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB)
-![Bun](https://img.shields.io/badge/Bun-%23000000.svg?style=for-the-badge&logo=bun&logoColor=white)
-![EJS](https://img.shields.io/badge/ejs-%23B4CA65.svg?style=for-the-badge&logo=ejs&logoColor=black)
-![Nodemon](https://img.shields.io/badge/NODEMON-%23323330.svg?style=for-the-badge&logo=nodemon&logoColor=%23BBDEAD)
-![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white)
-![Socket.io](https://img.shields.io/badge/Socket.io-black?style=for-the-badge&logo=socket.io&logoColor=white)
-
-**Database**
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
-
-**Cloud & DevOps**
-![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)
-![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white)
-
-**Tools**
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+**Core stack:** React.js, Next.js, Node.js, Express, TypeScript, MongoDB, REST APIs, Tailwind CSS, Bootstrap, GSAP, Redux, Socket.io, AWS
 
 ---
 
-## 📊 GitHub Stats:
-![Hadi's GitHub stats](https://github-stats-extended.vercel.app/api?username=ABDULHADI00007&theme=radical&hide_border=false&include_all_commits=true&count_private=true)
+## 🤖 AI Tools
 
-![GitHub Streak](https://streak-stats.demolab.com/?user=ABDULHADI00007&theme=radical&hide_border=false)
+![Antigravity](https://img.shields.io/badge/Antigravity-6C63FF?style=for-the-badge)
+![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge)
+![ChatGPT](https://img.shields.io/badge/ChatGPT-10A37F?style=for-the-badge&logo=openai&logoColor=white)
 
-![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=ABDULHADI00007&theme=radical&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
-
----
-
-## 🏆 GitHub Trophies
-
+- Antigravity
+- Claude Code
+- ChatGPT
 
 ---
 
-### ✍️ Random Dev Quote
-![Random Dev Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+## 🚀 Projects
+
+- **Autobots** — https://botslisting.com/ — AI automation marketplace, built from scratch
+- **NuHelixX RE** — https://nuhelixxre.com/ — Real estate project with CRM
+- **Soulmate Scents** — https://soulmatesecents.com/ — Built the whole site from scratch
+- **Solvevare**
+- **CattleMerch** — https://cattlemerch.com/
 
 ---
 
-## 📫 How to reach me
+## 🌐 Connect With Me
 
-- 📧 Email: **abdulhadikhan2k5@gmail.com**
-- 🐙 GitHub: **[ABDULHADI00007](https://github.com/ABDULHADI00007)**
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://hadi-portfolio-one.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hadi-siddiqui-4b6863369/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abdulhadikhan2k5@gmail.com)
 
-![Footer](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=footer)
+- 🌐 Portfolio: https://hadi-portfolio-one.vercel.app/
+- 💼 LinkedIn: https://www.linkedin.com/in/hadi-siddiqui-4b6863369/
+- ✉️ Email: abdulhadikhan2k5@gmail.com
