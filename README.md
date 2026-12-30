@@ -47,6 +47,10 @@
 - Antigravity
 - Claude Code
 - ChatGPT
+- Claude
+- Cursor
+- GitHub Copilot
+- v0
 
 ---
 
@@ -55,7 +59,7 @@
 - **Autobots** — https://botslisting.com/ — AI automation marketplace, built from scratch
 - **NuHelixX RE** — https://nuhelixxre.com/ — Real estate project with CRM
 - **Soulmate Scents** — https://soulmatesecents.com/ — Built the whole site from scratch
-- **Solvevare**
+- **Solvevare** - http://solvevare.com/ - Designed mockups for the company website
 - **CattleMerch** — https://cattlemerch.com/
 
 ---
