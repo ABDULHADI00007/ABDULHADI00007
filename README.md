@@ -10,7 +10,7 @@
 
 - 💻 Full Stack Developer based in **Karachi** with **2.5 years of experience**
 - 🎓 BS Computer Science (in progress) — **University of Karachi**
-- 🧑‍💻 Also training at **Aptech**
+- 🧑‍💻 **Aptech** - 2-year course completed (2023-2025)
 - 🤝 Interested in collaborating on open-source and real-world MERN stack projects
 - 💬 Ask me about **React, Next.js, Node.js, MongoDB, REST APIs**
 - ⚡ Fun fact: **I debug better with coffee ☕**
@@ -19,7 +19,6 @@
 
 ## 🛠️ Tech Stack & Skills
 
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![React.js](https://img.shields.io/badge/React.js-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
