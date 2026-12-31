@@ -8,7 +8,7 @@
 
 ## 💫 About Me
 
-- 💻 Full Stack Developer based in **Karachi** with **2.5 years of experience**
+- 💻 Full Stack Developer based in **Karachi** with **3 years of experience**
 - 🎓 BS Computer Science (in progress) — **University of Karachi**
 - 🧑‍💻 **Aptech** - 2-year course completed (2023-2025)
 - 🤝 Interested in collaborating on open-source and real-world MERN stack projects
